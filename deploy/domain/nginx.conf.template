@@ -1,0 +1,21 @@
+# Render RIFFRUSH_LISTEN_ADDRESS to the public-facing interface used by this Nginx.
+map $http_upgrade $riffrush_domain_connection {
+    default upgrade;
+    '' close;
+}
+
+server {
+    listen ${RIFFRUSH_LISTEN_ADDRESS}:80;
+    server_name ${RIFFRUSH_DOMAIN};
+    location /.well-known/acme-challenge/ { root /var/www/acme; }
+    location / { return 308 https://${RIFFRUSH_DOMAIN}$request_uri; }
+}
+
+server {
+    listen ${RIFFRUSH_LISTEN_ADDRESS}:443 ssl;
+    server_name ${RIFFRUSH_DOMAIN};
+    ssl_certificate /etc/letsencrypt/live/${RIFFRUSH_DOMAIN}/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/${RIFFRUSH_DOMAIN}/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    include /etc/nginx/riffrush-routes.conf;
+}

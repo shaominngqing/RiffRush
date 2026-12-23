@@ -1,0 +1,175 @@
+-- Classic playlists retained for existing selections and saved favorites.
+CREATE TABLE classic_playlists (
+  playlist_key INTEGER PRIMARY KEY,
+  source TEXT NOT NULL CHECK (source IN ('studio','applemusic')),
+  storefront TEXT NOT NULL,
+  external_id TEXT NOT NULL,
+  title TEXT NOT NULL,
+  subtitle TEXT NOT NULL,
+  artwork TEXT,
+  position INTEGER NOT NULL,
+  UNIQUE (source, storefront, external_id)
+);
+
+CREATE TABLE studio_recordings (
+  id TEXT PRIMARY KEY NOT NULL,
+  title TEXT NOT NULL,
+  artist TEXT NOT NULL,
+  audio_uri TEXT NOT NULL
+);
+
+CREATE TABLE classic_playlist_tracks (
+  playlist_key INTEGER NOT NULL REFERENCES classic_playlists(playlist_key) ON DELETE CASCADE,
+  position INTEGER NOT NULL,
+  recording_id TEXT NOT NULL REFERENCES studio_recordings(id) ON DELETE CASCADE,
+  PRIMARY KEY (playlist_key, position),
+  UNIQUE (playlist_key, recording_id)
+);
+
+-- Only credited recordings by the actual performer are eligible for title matching.
+-- The bundled performances of traditional melodies have no external match.
+CREATE TABLE studio_recording_matches (
+  artist TEXT NOT NULL COLLATE NOCASE,
+  title TEXT NOT NULL COLLATE NOCASE,
+  recording_id TEXT NOT NULL REFERENCES studio_recordings(id) ON DELETE CASCADE,
+  PRIMARY KEY (artist, title)
+);
+
+CREATE TABLE licensed_track_audio (
+  source TEXT NOT NULL CHECK (source IN ('itunes','netease')),
+  track_id TEXT NOT NULL,
+  audio_url TEXT NOT NULL CHECK (audio_url LIKE 'https://_%'),
+  PRIMARY KEY (source, track_id)
+);
+
+INSERT INTO classic_playlists (playlist_key, source, storefront, external_id, title, subtitle, artwork, position) VALUES
+  (1, 'studio', 'CN', 'school', '音乐课的前奏', '民歌与校园合唱', 'asset:assets/playlist_art/school.webp', 1),
+  (2, 'studio', 'CN', 'meme', '短视频里的名曲', '喜剧配乐', 'asset:assets/playlist_art/meme.webp', 2),
+  (3, 'studio', 'CN', 'stage', '一听就熟的古典', '管弦乐与芭蕾', 'asset:assets/playlist_art/stage.webp', 3),
+  (4, 'studio', 'CN', 'arcade', '像素游戏厅', '八位机音色', 'asset:assets/playlist_art/arcade.webp', 4),
+  (5, 'studio', 'CN', 'winter', '圣诞歌铃响', '节日金曲', 'asset:assets/playlist_art/winter.webp', 5),
+  (6, 'studio', 'CN', 'swing', '爵士唱片行', '拉格泰姆与摇摆', 'asset:assets/playlist_art/swing.webp', 6),
+  (7, 'studio', 'CN', 'spy', '侦探片开场', '悬疑配乐', 'asset:assets/playlist_art/spy.webp', 7),
+  (8, 'studio', 'CN', 'melodies', '耳熟的六段旋律', '童年儿歌', 'asset:assets/playlist_art/melodies.webp', 8),
+  (9, 'studio', 'CN', 'mixtape', '十首混合盲猜', '跨风格混合', 'asset:assets/playlist_art/mixtape.webp', 9),
+  (10, 'applemusic', 'CN', 'pl.7094457cee324d6ebb28388ccaeca7f3', '唱歌：国语流行', 'Apple Music 国语流行', NULL, 10),
+  (11, 'applemusic', 'CN', 'pl.6d8228f57b864a4296dc02d9761a0d9b', '热播金曲：国语流行', 'Apple Music 国语流行', NULL, 11),
+  (12, 'applemusic', 'CN', 'pl.beb783da7712481fbeed35be144bd48c', 'A-List：国语流行', 'Apple Music 国语流行', NULL, 12);
+
+INSERT INTO studio_recordings (id, title, artist, audio_uri) VALUES
+  ('USUAN1400011', 'Monkeys Spinning Monkeys', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1400011.m4a'),
+  ('USUAN1100772', 'Sneaky Snitch', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100772.m4a'),
+  ('USUAN1100768', 'Fluffing a Duck', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100768.m4a'),
+  ('USUAN1100085', 'Scheming Weasel (faster version)', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100085.m4a'),
+  ('USUAN1300012', 'Local Forecast - Elevator', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1300012.m4a'),
+  ('USUAN1400037', 'Carefree', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1400037.m4a'),
+  ('USUAN1100646', 'Investigations', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100646.m4a'),
+  ('USUAN1500058', 'Spy Glass', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1500058.m4a'),
+  ('USUAN1300013', 'Hitman', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1300013.m4a'),
+  ('USUAN1100372', 'Spy Groove', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100372.m4a'),
+  ('USUAN1100644', 'Sneaky Adventure', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100644.m4a'),
+  ('USUAN1500076', 'Pixelland', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1500076.m4a'),
+  ('USUAN1200067', '8bit Dungeon Boss', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1200067.m4a'),
+  ('USUAN1600045', 'Bit Shift', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1600045.m4a'),
+  ('USUAN1500073', 'Bit Quest', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1500073.m4a'),
+  ('USUAN1100833', 'Pixel Peeker Polka - faster', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100833.m4a'),
+  ('USUAN1200066', '8bit Dungeon Level', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1200066.m4a'),
+  ('USUAN1100625', '糖梅仙子之舞', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100625.m4a'),
+  ('USUAN1200072', '在山魔王的宫殿中', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1200072.m4a'),
+  ('USUAN1100787', '第一号裸体舞曲', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100787.m4a'),
+  ('USUAN1100546', '骷髅之舞', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100546.m4a'),
+  ('USUAN1100256', '西尔维娅拨弦波尔卡', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100256.m4a'),
+  ('USUAN1900059', '演艺人', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1900059.m4a'),
+  ('USUAN1900058', '枫叶拉格', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1900058.m4a'),
+  ('USUAN1100701', '无花果叶拉格', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100701.m4a'),
+  ('USUAN1900057', '蛙腿拉格', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1900057.m4a'),
+  ('USUAN1500022', 'Hep Cats', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1500022.m4a'),
+  ('USUAN1100128', 'Off to Osaka', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100128.m4a'),
+  ('USUAN1100889', '铃儿响叮当', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100889.m4a'),
+  ('USUAN1100369', '祝你圣诞快乐', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100369.m4a'),
+  ('USUAN1100075', '平安夜', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100075.m4a'),
+  ('USUAN1100366', '圣诞树', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100366.m4a'),
+  ('USUAN1100263', '装饰大厅', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100263.m4a'),
+  ('USUAN1100127', '圣善夜', 'Kevin MacLeod', 'asset:assets/melodies/USUAN1100127.m4a'),
+  ('1', '小星星', '法国民谣', 'asset:assets/melodies/1.m4a'),
+  ('2', '欢乐颂', '贝多芬', 'asset:assets/melodies/2.m4a'),
+  ('3', '两只老虎', '法国民谣', 'asset:assets/melodies/3.m4a'),
+  ('4', '铃儿响叮当', '詹姆斯·皮尔彭特', 'asset:assets/melodies/4.m4a'),
+  ('5', '伦敦桥', '英国民谣', 'asset:assets/melodies/5.m4a'),
+  ('6', '新年好', '传统民谣', 'asset:assets/melodies/6.m4a'),
+  ('jasmine', '茉莉花', '江苏民歌', 'asset:assets/melodies/jasmine.m4a'),
+  ('farewell', '送别', '约翰·奥德威曲', 'asset:assets/melodies/farewell.m4a'),
+  ('lang-syne', '友谊地久天长', '苏格兰民歌', 'asset:assets/melodies/lang-syne.m4a'),
+  ('greensleeves', '绿袖子', '英国民谣', 'asset:assets/melodies/greensleeves.m4a'),
+  ('red-river', '红河谷', '北美民歌', 'asset:assets/melodies/red-river.m4a'),
+  ('rowboat', '划船歌', '传统童谣', 'asset:assets/melodies/rowboat.m4a');
+
+INSERT INTO classic_playlist_tracks (playlist_key, position, recording_id) VALUES
+  (1, 1, 'jasmine'),
+  (1, 2, 'farewell'),
+  (1, 3, 'lang-syne'),
+  (1, 4, 'greensleeves'),
+  (1, 5, 'red-river'),
+  (1, 6, 'rowboat'),
+  (1, 7, '2'),
+  (1, 8, '1'),
+  (2, 1, 'USUAN1400011'),
+  (2, 2, 'USUAN1100772'),
+  (2, 3, 'USUAN1100768'),
+  (2, 4, 'USUAN1100085'),
+  (2, 5, 'USUAN1300012'),
+  (2, 6, 'USUAN1400037'),
+  (3, 1, 'USUAN1100625'),
+  (3, 2, 'USUAN1200072'),
+  (3, 3, 'USUAN1100787'),
+  (3, 4, 'USUAN1100546'),
+  (3, 5, 'USUAN1100256'),
+  (3, 6, 'USUAN1900059'),
+  (4, 1, 'USUAN1500076'),
+  (4, 2, 'USUAN1200067'),
+  (4, 3, 'USUAN1600045'),
+  (4, 4, 'USUAN1500073'),
+  (4, 5, 'USUAN1100833'),
+  (4, 6, 'USUAN1200066'),
+  (5, 1, 'USUAN1100889'),
+  (5, 2, 'USUAN1100369'),
+  (5, 3, 'USUAN1100075'),
+  (5, 4, 'USUAN1100366'),
+  (5, 5, 'USUAN1100263'),
+  (5, 6, 'USUAN1100127'),
+  (6, 1, 'USUAN1900058'),
+  (6, 2, 'USUAN1900059'),
+  (6, 3, 'USUAN1100701'),
+  (6, 4, 'USUAN1900057'),
+  (6, 5, 'USUAN1500022'),
+  (6, 6, 'USUAN1100128'),
+  (7, 1, 'USUAN1100646'),
+  (7, 2, 'USUAN1500058'),
+  (7, 3, 'USUAN1300013'),
+  (7, 4, 'USUAN1100372'),
+  (7, 5, 'USUAN1100644'),
+  (8, 1, '1'),
+  (8, 2, '2'),
+  (8, 3, '3'),
+  (8, 4, '4'),
+  (8, 5, '5'),
+  (8, 6, '6'),
+  (9, 1, 'jasmine'),
+  (9, 2, 'farewell'),
+  (9, 3, 'lang-syne'),
+  (9, 4, 'greensleeves'),
+  (9, 5, 'red-river'),
+  (9, 6, '2'),
+  (9, 7, '3'),
+  (9, 8, '4'),
+  (9, 9, 'USUAN1100625'),
+  (9, 10, 'USUAN1200072'),
+  (9, 11, 'USUAN1100787'),
+  (9, 12, 'USUAN1900059'),
+  (9, 13, 'USUAN1100075'),
+  (9, 14, 'USUAN1100369'),
+  (9, 15, 'USUAN1400011'),
+  (9, 16, 'USUAN1100772');
+
+INSERT INTO studio_recording_matches (artist, title, recording_id)
+SELECT artist, title, id FROM studio_recordings WHERE id LIKE 'USUAN%';

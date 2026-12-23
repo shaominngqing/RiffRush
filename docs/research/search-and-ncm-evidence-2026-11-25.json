@@ -1,0 +1,335 @@
+{
+  "date": "2026-11-25",
+  "package": {
+    "name": "@neteasecloudmusicapienhanced/api",
+    "version": "4.41.1"
+  },
+  "authentication": {
+    "userAccountLogin": false,
+    "anonymousSdkSession": true,
+    "userCookieUsed": false,
+    "unblock": false,
+    "alternateMusicProviders": false,
+    "spoofedCountryIP": false
+  },
+  "method": "SDK anonymous initialization, exact artist search, artist songs by hot order, title deduplication, song_url_v1 standard quality; Android downloads provider URLs directly and uses existing SessionPlayback/AudioCache to extract real waveforms and play ten-second clips. Volume was zero. No production NetEase adapter or game score writes.",
+  "catalog": [
+    {
+      "artist": "周杰伦",
+      "round": 1,
+      "requestedLimit": 30,
+      "uniqueCandidates": 27,
+      "returnedAudioUrls": 7,
+      "searchMs": 245,
+      "songsMs": 301,
+      "urlsMs": 305
+    },
+    {
+      "artist": "陈奕迅",
+      "round": 1,
+      "requestedLimit": 30,
+      "uniqueCandidates": 30,
+      "returnedAudioUrls": 30,
+      "searchMs": 225,
+      "songsMs": 243,
+      "urlsMs": 313
+    },
+    {
+      "artist": "五月天",
+      "round": 1,
+      "requestedLimit": 30,
+      "uniqueCandidates": 24,
+      "returnedAudioUrls": 23,
+      "searchMs": 237,
+      "songsMs": 324,
+      "urlsMs": 240
+    },
+    {
+      "artist": "周杰伦",
+      "round": 2,
+      "requestedLimit": 30,
+      "uniqueCandidates": 27,
+      "returnedAudioUrls": 7,
+      "searchMs": 221,
+      "songsMs": 304,
+      "urlsMs": 281
+    },
+    {
+      "artist": "陈奕迅",
+      "round": 2,
+      "requestedLimit": 30,
+      "uniqueCandidates": 30,
+      "returnedAudioUrls": 30,
+      "searchMs": 219,
+      "songsMs": 236,
+      "urlsMs": 249
+    },
+    {
+      "artist": "五月天",
+      "round": 2,
+      "requestedLimit": 30,
+      "uniqueCandidates": 24,
+      "returnedAudioUrls": 23,
+      "searchMs": 217,
+      "songsMs": 327,
+      "urlsMs": 251
+    },
+    {
+      "artist": "周杰伦",
+      "round": 3,
+      "requestedLimit": 30,
+      "uniqueCandidates": 27,
+      "returnedAudioUrls": 7,
+      "searchMs": 216,
+      "songsMs": 297,
+      "urlsMs": 217
+    },
+    {
+      "artist": "陈奕迅",
+      "round": 3,
+      "requestedLimit": 30,
+      "uniqueCandidates": 30,
+      "returnedAudioUrls": 30,
+      "searchMs": 227,
+      "songsMs": 255,
+      "urlsMs": 248
+    },
+    {
+      "artist": "五月天",
+      "round": 3,
+      "requestedLimit": 30,
+      "uniqueCandidates": 24,
+      "returnedAudioUrls": 23,
+      "searchMs": 225,
+      "songsMs": 330,
+      "urlsMs": 231
+    }
+  ],
+  "expandedJayPool": {
+    "requestedLimit": 200,
+    "uniqueCandidates": 166,
+    "returnedAudioUrls": 16,
+    "unavailableExamples": [
+      "简单爱",
+      "晴天",
+      "稻香",
+      "七里香",
+      "夜曲",
+      "青花瓷"
+    ],
+    "availableTitles": [
+      "布拉格广场",
+      "想你就写信 (Live)",
+      "默 (Live)",
+      "刀马旦",
+      "手牵手",
+      "骑士精神",
+      "因为爱情 (Live)",
+      "沧海一声笑 (Live)",
+      "海盗",
+      "乌克丽丽 (Live)",
+      "让我一次爱个够 + 因为爱所以爱 + 抚仙湖 + 等你下课 + 霍元甲 + 万里长城永不倒 (Live)",
+      "Try (Kung Fu Panda 3 Official Theme Song)",
+      "一笑而过 + 你的背包 (Live)",
+      "只有为你 + 安静 + 不管有多苦 + 满 + 我要夏天 (Live)",
+      "山歌好比春江水.多谢了(Live)",
+      "结尾曲-友谊地久天长(Live)"
+    ]
+  },
+  "android": {
+    "deviceModel": "23127PN0CC",
+    "os": "Android 14",
+    "applicationId": "app.riffrush.audio_probe",
+    "passedSessions": 7,
+    "passedQuestions": 70,
+    "distinctTracks": 30,
+    "secondsPerQuestion": 10,
+    "firstThreeLoadMs": {
+      "min": 3967,
+      "max": 5846
+    },
+    "switchMs": {
+      "min": 47,
+      "median": 99.0,
+      "max": 409
+    },
+    "sessions": [
+      {
+        "round": 1,
+        "artist": "陈奕迅",
+        "questions": 10,
+        "firstThreeMs": 4460,
+        "loadedMs": [
+          2159,
+          3340,
+          4460,
+          6285,
+          7107,
+          8173,
+          9245,
+          10284,
+          11008,
+          12370
+        ],
+        "totalMs": 108352
+      },
+      {
+        "round": 1,
+        "artist": "五月天",
+        "questions": 10,
+        "firstThreeMs": 4814,
+        "loadedMs": [
+          1572,
+          3580,
+          4814,
+          6623,
+          8095,
+          9409,
+          11277,
+          12118,
+          12952,
+          14746
+        ],
+        "totalMs": 108315
+      },
+      {
+        "round": 2,
+        "artist": "陈奕迅",
+        "questions": 10,
+        "firstThreeMs": 4108,
+        "loadedMs": [
+          1541,
+          2882,
+          4108,
+          5807,
+          6688,
+          8130,
+          9585,
+          11091,
+          12156,
+          13799
+        ],
+        "totalMs": 107514
+      },
+      {
+        "round": 2,
+        "artist": "五月天",
+        "questions": 10,
+        "firstThreeMs": 5846,
+        "loadedMs": [
+          1588,
+          4212,
+          5846,
+          7745,
+          9431,
+          10746,
+          12499,
+          13629,
+          14569,
+          16467
+        ],
+        "totalMs": 109234
+      },
+      {
+        "round": 3,
+        "artist": "陈奕迅",
+        "questions": 10,
+        "firstThreeMs": 3967,
+        "loadedMs": [
+          1496,
+          2637,
+          3967,
+          5649,
+          6605,
+          8112,
+          9442,
+          10779,
+          11628,
+          13224
+        ],
+        "totalMs": 107436
+      },
+      {
+        "round": 3,
+        "artist": "五月天",
+        "questions": 10,
+        "firstThreeMs": 4491,
+        "loadedMs": [
+          1836,
+          3055,
+          4491,
+          6699,
+          8111,
+          9454,
+          11130,
+          12063,
+          12916,
+          14560
+        ],
+        "totalMs": 107946
+      },
+      {
+        "round": 1,
+        "artist": "周杰伦",
+        "questions": 10,
+        "firstThreeMs": 4614,
+        "loadedMs": [
+          2305,
+          3253,
+          4614,
+          5897,
+          16231,
+          17468,
+          18985,
+          20518,
+          21795,
+          22651
+        ],
+        "totalMs": 108317
+      }
+    ]
+  },
+  "searchOptimization": {
+    "date": "2026-11-25",
+    "location": "test backend container",
+    "samplesPerTerm": 1,
+    "measurement": "fresh ITunesCatalog; metadata first, then artwork with cached metadata; excludes handset RTT",
+    "results": [
+      {
+        "term": "周杰伦",
+        "searchMs": 569,
+        "additionalCoverMs": 640,
+        "entries": 4
+      },
+      {
+        "term": "陈奕迅",
+        "searchMs": 433,
+        "additionalCoverMs": 447,
+        "entries": 3
+      },
+      {
+        "term": "五月天",
+        "searchMs": 475,
+        "additionalCoverMs": 3532,
+        "entries": 40
+      }
+    ]
+  },
+  "checks": {
+    "serverTests": 12,
+    "flutterTests": 23,
+    "flutterAnalyze": "passed",
+    "webBuild": "passed",
+    "httpHealth": "passed",
+    "httpsHealth": "passed",
+    "browserSearchAndArtistDetail": "passed"
+  },
+  "limitations": [
+    "One Android device on its current network; not a carrier-wide or long-term availability test.",
+    "Eason and Mayday each repeated the same ten distinct tracks three times; Jay used ten tracks once.",
+    "Some returned resources are free full tracks, not previews; playback still clips ten seconds.",
+    "Music quality was not subjectively auditioned because native playback was muted.",
+    "Existing installed game APKs retain legacy search behavior until rebuilt.",
+    "iTunes remains the production music source; no cross-source matching or new source adapter was shipped."
+  ]
+}

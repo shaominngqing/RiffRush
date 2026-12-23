@@ -1,0 +1,1349 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "scope": "One local execution environment; network route not independently verified. Metadata and ffprobe container/codec probes only, no Flutter device playback or mainland carrier coverage test. No Apple account or developer token used. Counts are returned records, not full catalog size.",
+  "method": {
+    "artistSearch": "6 serial GET requests, entity=musicArtist, limit=10",
+    "songLookup": "6 serial GET requests, entity=song, limit=200",
+    "albumLookup": "2 serial GET requests",
+    "audioProbe": "4 ffprobe requests, concurrency=2, no retained audio files",
+    "toolchain": "Flutter 3.41.4 / Dart 3.11.1; no dependency resolution performed"
+  },
+  "artistSearch": [
+    {
+      "term": "周杰伦",
+      "country": "hk",
+      "url": "https://itunes.apple.com/search?term=%E5%91%A8%E6%9D%B0%E4%BC%A6&country=hk&media=music&entity=musicArtist&attribute=artistTerm&limit=10",
+      "status": 200,
+      "elapsedSeconds": 1.195,
+      "resultCount": 4,
+      "results": [
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰倫",
+          "artistLinkUrl": "https://music.apple.com/hk/artist/%E5%91%A8%E6%9D%B0%E5%80%AB/300117743?uo=4",
+          "artistId": 300117743,
+          "amgArtistId": 761143,
+          "primaryGenreName": "國語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰伦战队",
+          "artistLinkUrl": "https://music.apple.com/hk/artist/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%88%B0%E9%9A%8A/1600212581?uo=4",
+          "artistId": 1600212581
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰伦子(微唱)",
+          "artistLinkUrl": "https://music.apple.com/hk/artist/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%AD%90-%E5%BE%AE%E5%94%B1/1800814928?uo=4",
+          "artistId": 1800814928
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "林俊傑",
+          "artistLinkUrl": "https://music.apple.com/hk/artist/%E6%9E%97%E4%BF%8A%E5%82%91/216635866?uo=4",
+          "artistId": 216635866,
+          "amgArtistId": 1027328,
+          "primaryGenreName": "國語流行樂",
+          "primaryGenreId": 1253
+        }
+      ]
+    },
+    {
+      "term": "周杰伦",
+      "country": "tw",
+      "url": "https://itunes.apple.com/search?term=%E5%91%A8%E6%9D%B0%E4%BC%A6&country=tw&media=music&entity=musicArtist&attribute=artistTerm&limit=10",
+      "status": 200,
+      "elapsedSeconds": 1.231,
+      "resultCount": 4,
+      "results": [
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰倫",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E5%91%A8%E6%9D%B0%E5%80%AB/300117743?uo=4",
+          "artistId": 300117743,
+          "amgArtistId": 761143,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰伦战队",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%88%B0%E9%9A%8A/1600212581?uo=4",
+          "artistId": 1600212581
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰伦子(微唱)",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%AD%90-%E5%BE%AE%E5%94%B1/1800814928?uo=4",
+          "artistId": 1800814928
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "林俊傑",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E6%9E%97%E4%BF%8A%E5%82%91/216635866?uo=4",
+          "artistId": 216635866,
+          "amgArtistId": 1027328,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        }
+      ]
+    },
+    {
+      "term": "周杰伦",
+      "country": "us",
+      "url": "https://itunes.apple.com/search?term=%E5%91%A8%E6%9D%B0%E4%BC%A6&country=us&media=music&entity=musicArtist&attribute=artistTerm&limit=10",
+      "status": 200,
+      "elapsedSeconds": 1.119,
+      "resultCount": 4,
+      "results": [
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰倫",
+          "artistLinkUrl": "https://music.apple.com/us/artist/jay-chou/300117743?uo=4",
+          "artistId": 300117743,
+          "amgArtistId": 761143,
+          "primaryGenreName": "Mandopop",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰伦战队",
+          "artistLinkUrl": "https://music.apple.com/us/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%88%98%E9%98%9F/1600212581?uo=4",
+          "artistId": 1600212581
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰伦子(微唱)",
+          "artistLinkUrl": "https://music.apple.com/us/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6%E5%AD%90-%E5%BE%AE%E5%94%B1/1800814928?uo=4",
+          "artistId": 1800814928
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "林俊傑",
+          "artistLinkUrl": "https://music.apple.com/us/artist/jj-lin/216635866?uo=4",
+          "artistId": 216635866,
+          "amgArtistId": 1027328,
+          "primaryGenreName": "Mandopop",
+          "primaryGenreId": 1253
+        }
+      ]
+    },
+    {
+      "term": "周杰伦",
+      "country": "cn",
+      "url": "https://itunes.apple.com/search?term=%E5%91%A8%E6%9D%B0%E4%BC%A6&country=cn&media=music&entity=musicArtist&attribute=artistTerm&limit=10",
+      "status": 200,
+      "elapsedSeconds": 1.302,
+      "resultCount": 10,
+      "results": [
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰倫",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/%E5%91%A8%E6%9D%B0%E4%BC%A6/300117743?uo=4",
+          "artistId": 300117743,
+          "amgArtistId": 761143,
+          "primaryGenreName": "国语流行",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "郑杰伦",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/%E9%83%91%E6%9D%B0%E4%BC%A6/1509450070?uo=4",
+          "artistId": 1509450070,
+          "primaryGenreName": "国语流行",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "Ayase",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/ayase/1487088719?uo=4",
+          "artistId": 1487088719,
+          "primaryGenreName": "J-Pop",
+          "primaryGenreId": 27
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "John Legend",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/john-legend/16586443?uo=4",
+          "artistId": 16586443,
+          "amgArtistId": 656015,
+          "primaryGenreName": "R&B/灵魂乐",
+          "primaryGenreId": 15
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "袁詠琳",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/%E8%A2%81%E5%92%8F%E7%90%B3/339036975?uo=4",
+          "artistId": 339036975,
+          "primaryGenreName": "国语流行",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "五月天 阿信",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/%E4%BA%94%E6%9C%88%E5%A4%A9-%E9%98%BF%E4%BF%A1/185511960?uo=4",
+          "artistId": 185511960,
+          "primaryGenreName": "国语流行",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "張惠妹",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/%E5%BC%A0%E6%83%A0%E5%A6%B9/422255649?uo=4",
+          "artistId": 422255649,
+          "amgArtistId": 320442,
+          "primaryGenreName": "国语流行",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "林俊傑",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/%E6%9E%97%E4%BF%8A%E6%9D%B0/216635866?uo=4",
+          "artistId": 216635866,
+          "amgArtistId": 1027328,
+          "primaryGenreName": "国语流行",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "陳奕迅",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/%E9%99%88%E5%A5%95%E8%BF%85/137938148?uo=4",
+          "artistId": 137938148,
+          "amgArtistId": 320443,
+          "primaryGenreName": "粤语流行",
+          "primaryGenreId": 1251
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "王力宏",
+          "artistLinkUrl": "https://music.apple.com/cn/artist/%E7%8E%8B%E5%8A%9B%E5%AE%8F/117741179?uo=4",
+          "artistId": 117741179,
+          "amgArtistId": 880016,
+          "primaryGenreName": "国语流行",
+          "primaryGenreId": 1253
+        }
+      ]
+    },
+    {
+      "term": "陈奕迅",
+      "country": "hk",
+      "url": "https://itunes.apple.com/search?term=%E9%99%88%E5%A5%95%E8%BF%85&country=hk&media=music&entity=musicArtist&attribute=artistTerm&limit=10",
+      "status": 200,
+      "elapsedSeconds": 1.232,
+      "resultCount": 3,
+      "results": [
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "陳奕迅",
+          "artistLinkUrl": "https://music.apple.com/hk/artist/%E9%99%B3%E5%A5%95%E8%BF%85/137938148?uo=4",
+          "artistId": 137938148,
+          "amgArtistId": 320443,
+          "primaryGenreName": "廣東歌/香港流行樂",
+          "primaryGenreId": 1251
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "H3MBand",
+          "artistLinkUrl": "https://music.apple.com/hk/artist/%E9%99%B3%E5%A5%95%E8%BF%85-h3mband/1473111062?uo=4",
+          "artistId": 1473111062,
+          "primaryGenreName": "流行樂",
+          "primaryGenreId": 14
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "eason and the duo band",
+          "artistLinkUrl": "https://music.apple.com/hk/artist/eason-and-the-duo-band/1431690029?uo=4",
+          "artistId": 1431690029,
+          "primaryGenreName": "廣東歌/香港流行樂",
+          "primaryGenreId": 1251
+        }
+      ]
+    },
+    {
+      "term": "五月天",
+      "country": "tw",
+      "url": "https://itunes.apple.com/search?term=%E4%BA%94%E6%9C%88%E5%A4%A9&country=tw&media=music&entity=musicArtist&attribute=artistTerm&limit=10",
+      "status": 200,
+      "elapsedSeconds": 1.144,
+      "resultCount": 10,
+      "results": [
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "五月天",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E4%BA%94%E6%9C%88%E5%A4%A9/369211611?uo=4",
+          "artistId": 369211611,
+          "amgArtistId": 875092,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "Mayday",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E4%BA%94%E6%9C%88%E5%A4%A9/6951126?uo=4",
+          "artistId": 6951126,
+          "amgArtistId": 527655,
+          "primaryGenreName": "嘻哈/饒舌",
+          "primaryGenreId": 18
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "五月天 怪獸",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E4%BA%94%E6%9C%88%E5%A4%A9-%E6%80%AA%E7%8D%B8/990581320?uo=4",
+          "artistId": 990581320,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "五月天 石頭",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E4%BA%94%E6%9C%88%E5%A4%A9-%E7%9F%B3%E9%A0%AD/918291587?uo=4",
+          "artistId": 918291587,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "五月天 阿信",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E4%BA%94%E6%9C%88%E5%A4%A9-%E9%98%BF%E4%BF%A1/185511960?uo=4",
+          "artistId": 185511960,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "Lukas Graham",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/lukas-graham/473219952?uo=4",
+          "artistId": 473219952,
+          "amgArtistId": 2768289,
+          "primaryGenreName": "流行樂",
+          "primaryGenreId": 14
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "Monster Wen",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E6%80%AA%E7%8D%B8/627017295?uo=4",
+          "artistId": 627017295,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "周杰倫",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E5%91%A8%E6%9D%B0%E5%80%AB/300117743?uo=4",
+          "artistId": 300117743,
+          "amgArtistId": 761143,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "張惠妹",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E5%BC%B5%E6%83%A0%E5%A6%B9/422255649?uo=4",
+          "artistId": 422255649,
+          "amgArtistId": 320442,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        },
+        {
+          "wrapperType": "artist",
+          "artistType": "Artist",
+          "artistName": "鄧紫棋",
+          "artistLinkUrl": "https://music.apple.com/tw/artist/%E9%84%A7%E7%B4%AB%E6%A3%8B/425208570?uo=4",
+          "artistId": 425208570,
+          "amgArtistId": 339119,
+          "primaryGenreName": "華語流行樂",
+          "primaryGenreId": 1253
+        }
+      ]
+    }
+  ],
+  "songLookup": [
+    {
+      "artist": "周杰伦",
+      "artistId": 300117743,
+      "country": "hk",
+      "url": "https://itunes.apple.com/lookup?id=300117743&country=hk&entity=song&limit=200",
+      "status": 200,
+      "elapsedSeconds": 10.752,
+      "resultCount": 201,
+      "songCount": 200,
+      "previewCount": 200,
+      "distinctTitles": 188,
+      "duplicateTitles": {
+        "夜曲": 2,
+        "稻香": 2,
+        "屋頂": 2,
+        "等你下課": 2,
+        "說好不哭": 2,
+        "我是如此相信": 2,
+        "Mojito": 2,
+        "晴天 (Live)": 2,
+        "滄海一聲笑 (Live)": 2,
+        "開不了口 (Live)": 2,
+        "不愛我就拉倒": 2,
+        "稻香 (Live)": 2
+      },
+      "samples": [
+        {
+          "trackId": 1721450047,
+          "trackName": "擱淺",
+          "artistName": "周杰倫",
+          "artistId": 300117743,
+          "collectionName": "七里香",
+          "trackTimeMillis": 238133,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/2b/c5/a42bc51e-5165-fc91-cea3-6f4dda6130dd/mzaf_5350115574480063921.plus.aac.p.m4a",
+          "country": "HKG"
+        },
+        {
+          "trackId": 1721454117,
+          "trackName": "楓",
+          "artistName": "周杰倫",
+          "artistId": 300117743,
+          "collectionName": "11月的蕭邦",
+          "trackTimeMillis": 277027,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/b1/c7/80b1c74f-dbd0-405a-794b-383a32fbda90/mzaf_9842841332089591961.plus.aac.p.m4a",
+          "country": "HKG"
+        },
+        {
+          "trackId": 1721464906,
+          "trackName": "晴天",
+          "artistName": "周杰倫",
+          "artistId": 300117743,
+          "collectionName": "葉惠美",
+          "trackTimeMillis": 269747,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/dd/a1/96dda1b7-d113-111b-7f7f-4df7cfaaed49/mzaf_3832701054590122093.plus.aac.p.m4a",
+          "country": "HKG"
+        }
+      ],
+      "liveTitleCount": 33,
+      "differentPrimaryArtistCount": 9
+    },
+    {
+      "artist": "周杰伦",
+      "artistId": 300117743,
+      "country": "tw",
+      "url": "https://itunes.apple.com/lookup?id=300117743&country=tw&entity=song&limit=200",
+      "status": 200,
+      "elapsedSeconds": 7.066,
+      "resultCount": 201,
+      "songCount": 200,
+      "previewCount": 200,
+      "distinctTitles": 193,
+      "duplicateTitles": {
+        "明明就": 2,
+        "說好不哭": 2,
+        "等你下課 (with 楊瑞代)": 2,
+        "紅塵客棧": 2,
+        "Mojito": 2,
+        "不愛我就拉倒": 2,
+        "哪裡都是你": 2
+      },
+      "samples": [
+        {
+          "trackId": 1118757877,
+          "trackName": "告白氣球",
+          "artistName": "周杰倫",
+          "artistId": 300117743,
+          "collectionName": "周杰倫的床邊故事",
+          "trackTimeMillis": 215590,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/24/59/e5245986-c2d0-a701-5bde-bbc9373da1dc/mzaf_13819014783674734406.plus.aac.p.m4a",
+          "country": "TWN"
+        },
+        {
+          "trackId": 536030695,
+          "trackName": "青花瓷",
+          "artistName": "周杰倫",
+          "artistId": 300117743,
+          "collectionName": "我很忙",
+          "trackTimeMillis": 239347,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/15/ff/3a15ff0b-ee24-a863-db04-8a489be66397/mzaf_1259240667288251806.plus.aac.p.m4a",
+          "country": "TWN"
+        },
+        {
+          "trackId": 1118757873,
+          "trackName": "不該 (with 張惠妹)",
+          "artistName": "周杰倫",
+          "artistId": 300117743,
+          "collectionName": "周杰倫的床邊故事",
+          "trackTimeMillis": 291407,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/f5/19/0df519a2-6d7f-335b-91de-6af767d4bb5b/mzaf_11003893469591393047.plus.aac.p.m4a",
+          "country": "TWN"
+        }
+      ],
+      "liveTitleCount": 24,
+      "differentPrimaryArtistCount": 4
+    },
+    {
+      "artist": "周杰伦",
+      "artistId": 300117743,
+      "country": "us",
+      "url": "https://itunes.apple.com/lookup?id=300117743&country=us&entity=song&limit=200",
+      "status": 200,
+      "elapsedSeconds": 7.852,
+      "resultCount": 201,
+      "songCount": 200,
+      "previewCount": 200,
+      "distinctTitles": 181,
+      "duplicateTitles": {
+        "屋頂": 2,
+        "恆星不忘 Forever Forever": 2,
+        "沧海一声笑 (Live)": 2,
+        "告白气球 (Live)": 2,
+        "因为爱情 (Live)": 2,
+        "恒星 (Live)": 2,
+        "Terrace Field + Dad, I'm home (Live)": 2,
+        "Rice Field": 2,
+        "Tornado (Live)": 2,
+        "Her Eyelashes (Live)": 2,
+        "Black Humor (Live)": 2,
+        "In The Name of Father": 2,
+        "You Hear Me (Live)": 2,
+        "Christmas Star (feat. Gary Yang)": 2,
+        "I Find It Hard To Say (Live)": 2,
+        "Nunchucks (Live)": 3,
+        "Rice Field (Live)": 2,
+        "Sunny Day (Live)": 2
+      },
+      "samples": [
+        {
+          "trackId": 1441633014,
+          "trackName": "屋頂",
+          "artistName": "Landy Wen & Jay Chou",
+          "artistId": 420105401,
+          "collectionName": "愛回溫 新歌+精選",
+          "trackTimeMillis": 319040,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/9b/f9/ed9bf9bd-7475-bc6c-6be0-e02531097bd1/mzaf_4950304544004788100.plus.aac.p.m4a",
+          "country": "USA"
+        },
+        {
+          "trackId": 1601697299,
+          "trackName": "千里之外 (Live)",
+          "artistName": "Fei Yu-Ching & Jay Chou",
+          "artistId": 369206337,
+          "collectionName": "中国新歌声 第7期",
+          "trackTimeMillis": 230240,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/5e/0f/505e0fb5-8a11-b565-dd70-f751b98a0843/mzaf_594043236819269693.plus.aac.p.m4a",
+          "country": "USA"
+        },
+        {
+          "trackId": 1858840773,
+          "trackName": "恆星不忘 Forever Forever",
+          "artistName": "Jay Chou, Jerry Yan, Van Ness Wu, Vic Chou & Ashin Chen",
+          "artistId": 300117743,
+          "collectionName": "恆星不忘 Forever Forever - Single",
+          "trackTimeMillis": 287500,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/cd/f4/9bcdf41c-f7e7-fda5-215e-21d4b3c2b6a9/mzaf_16443654283160254018.plus.aac.p.m4a",
+          "country": "USA"
+        }
+      ],
+      "liveTitleCount": 87,
+      "differentPrimaryArtistCount": 17
+    },
+    {
+      "artist": "周杰伦",
+      "artistId": 300117743,
+      "country": "cn",
+      "url": "https://itunes.apple.com/lookup?id=300117743&country=cn&entity=song&limit=200",
+      "status": 200,
+      "elapsedSeconds": 4.718,
+      "resultCount": 201,
+      "songCount": 200,
+      "previewCount": 200,
+      "distinctTitles": 186,
+      "duplicateTitles": {
+        "晴天 (Live)": 2,
+        "双截棍 (Live)": 3,
+        "东风破 (Live)": 2,
+        "半岛铁盒 (Live)": 2,
+        "青花瓷 (Live)": 2,
+        "不能说的秘密 (Live)": 2,
+        "龙卷风 (Live)": 3,
+        "乌克丽丽 (Live)": 2,
+        "开不了口 (Live)": 2,
+        "龙卷风 (Instrumental)": 2,
+        "以父之名 (Live)": 3
+      },
+      "samples": [
+        {
+          "trackId": 536686969,
+          "trackName": "暗号 (Live)",
+          "artistName": "周杰伦",
+          "artistId": 300117743,
+          "collectionName": "The One 周杰伦演唱会",
+          "trackTimeMillis": 287387,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/89/a9/9c89a977-22f1-612f-d534-e321e841d0c9/mzaf_14689484468896032593.plus.aac.p.m4a",
+          "country": "CHN"
+        },
+        {
+          "trackId": 536248195,
+          "trackName": "说了再见",
+          "artistName": "周杰伦",
+          "artistId": 300117743,
+          "collectionName": "跨时代",
+          "trackTimeMillis": 282720,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/38/dd/b838dd8f-828b-9afc-ecaf-a889737c7d63/mzaf_843469504868868567.plus.aac.p.m4a",
+          "country": "CHN"
+        },
+        {
+          "trackId": 536687032,
+          "trackName": "你怎么连话都说不清楚 (Live)",
+          "artistName": "周杰伦",
+          "artistId": 300117743,
+          "collectionName": "The One 周杰伦演唱会",
+          "trackTimeMillis": 245973,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/79/0e/8d790ed2-641a-b05a-c536-6a536ede2eba/mzaf_14368331039138511786.plus.aac.p.m4a",
+          "country": "CHN"
+        }
+      ],
+      "liveTitleCount": 78,
+      "differentPrimaryArtistCount": 5
+    },
+    {
+      "artist": "陈奕迅",
+      "artistId": 137938148,
+      "country": "hk",
+      "url": "https://itunes.apple.com/lookup?id=137938148&country=hk&entity=song&limit=200",
+      "status": 200,
+      "elapsedSeconds": 5.262,
+      "resultCount": 201,
+      "songCount": 200,
+      "previewCount": 200,
+      "distinctTitles": 125,
+      "duplicateTitles": {
+        "歲月如歌": 5,
+        "明年今日": 4,
+        "我的快樂時代": 2,
+        "單車": 4,
+        "K歌之王": 4,
+        "人來人往": 4,
+        "Shall We Talk": 4,
+        "天下無雙": 2,
+        "漸漸": 2,
+        "十面埋伏": 4,
+        "大開眼戒": 2,
+        "Lonely Christmas": 3,
+        "與我常在": 2,
+        "我甚麼都沒有": 2,
+        "1874": 4,
+        "抱擁這分鐘": 2,
+        "可一可再": 2,
+        "綿綿": 4,
+        "孤兒仔": 2,
+        "活著多好": 3,
+        "葡萄成熟時": 2,
+        "富士山下": 3,
+        "十年": 4,
+        "傷信": 2,
+        "浮誇": 2,
+        "打回原形": 2,
+        "沙龍": 2,
+        "猜情尋": 2,
+        "你的背包": 2,
+        "今天等我來": 2,
+        "給愛麗斯": 2,
+        "與你常在": 2,
+        "七百年後": 2,
+        "失戀太少": 2,
+        "一切還好": 2,
+        "忘記歌詞": 2,
+        "兄妹": 2,
+        "白玫瑰": 2,
+        "愛是懷疑": 2,
+        "低等動物": 2,
+        "天使的禮物": 2,
+        "Katrina": 2,
+        "孤獨探戈": 2,
+        "不如不見": 2,
+        "於心有愧": 2,
+        "打得火熱": 2,
+        "不來也不去": 2,
+        "時代曲": 2,
+        "今天只做一件事": 2,
+        "全世界失眠": 2,
+        "破壞王": 2
+      },
+      "samples": [
+        {
+          "trackId": 542910175,
+          "trackName": "歲月如歌",
+          "artistName": "陳奕迅",
+          "artistId": 137938148,
+          "collectionName": "我的最好時代",
+          "trackTimeMillis": 207852,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/eb/3b/32eb3b10-5ebb-5d71-50d9-9d48078fd945/mzaf_1831765404490227037.plus.aac.p.m4a",
+          "country": "HKG"
+        },
+        {
+          "trackId": 542910176,
+          "trackName": "明年今日",
+          "artistName": "陳奕迅",
+          "artistId": 137938148,
+          "collectionName": "我的最好時代",
+          "trackTimeMillis": 206117,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/10/dc/3f10dc84-5682-6b00-f6bc-6bcf10a2e650/mzaf_4625524913555195676.plus.aac.p.m4a",
+          "country": "HKG"
+        },
+        {
+          "trackId": 892745294,
+          "trackName": "我的快樂時代",
+          "artistName": "陳奕迅",
+          "artistId": 137938148,
+          "collectionName": "我的快樂時代",
+          "trackTimeMillis": 216760,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/95/e5/8295e5dd-c8d4-164c-e633-705ed80d3b1d/mzaf_10165941270931453264.plus.aac.p.m4a",
+          "country": "HKG"
+        }
+      ],
+      "liveTitleCount": 7,
+      "differentPrimaryArtistCount": 2
+    },
+    {
+      "artist": "五月天",
+      "artistId": 369211611,
+      "country": "tw",
+      "url": "https://itunes.apple.com/lookup?id=369211611&country=tw&entity=song&limit=200",
+      "status": 200,
+      "elapsedSeconds": 5.226,
+      "resultCount": 201,
+      "songCount": 200,
+      "previewCount": 200,
+      "distinctTitles": 165,
+      "duplicateTitles": {
+        "溫柔": 2,
+        "倔強": 2,
+        "乾杯": 3,
+        "突然好想你": 2,
+        "傷心的人別聽慢歌 (貫徹快樂)": 2,
+        "我不願讓你一個人": 3,
+        "擁抱": 3,
+        "憨人": 2,
+        "知足": 3,
+        "入陣曲": 2,
+        "愛情的模樣": 2,
+        "離開地球表面": 2,
+        "瘋狂世界": 2,
+        "步步": 2,
+        "盛夏光年": 2,
+        "人生海海": 2,
+        "星空": 3,
+        "孫悟空": 2,
+        "終結孤單": 2,
+        "最重要的小事": 2,
+        "一顆蘋果": 2,
+        "彩虹": 2,
+        "如煙": 2,
+        "戀愛ing": 2,
+        "倉頡": 2,
+        "有些事現在不做 一輩子都不會做了": 2,
+        "第二人生": 2,
+        "諾亞方舟": 2,
+        "洗衣機": 2,
+        "夜訪吸血鬼": 2
+      },
+      "samples": [
+        {
+          "trackId": 1158763998,
+          "trackName": "派對動物",
+          "artistName": "五月天",
+          "artistId": 369211611,
+          "collectionName": "自傳",
+          "trackTimeMillis": 249957,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/c3/8f/34c38f00-ce4d-2c53-9b33-37805a623faf/mzaf_16070079516222580775.plus.aac.p.m4a",
+          "country": "TWN"
+        },
+        {
+          "trackId": 1158763996,
+          "trackName": "後來的我們",
+          "artistName": "五月天",
+          "artistId": 369211611,
+          "collectionName": "自傳",
+          "trackTimeMillis": 346282,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/1e/b2/5e1eb2ed-5761-783a-d5c1-6f9eef95edb3/mzaf_2179126581485006748.plus.aac.p.m4a",
+          "country": "TWN"
+        },
+        {
+          "trackId": 1546336919,
+          "trackName": "因為你 所以我",
+          "artistName": "五月天",
+          "artistId": 369211611,
+          "collectionName": "因為你 所以我 - Single",
+          "trackTimeMillis": 281216,
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/f3/16/e7f316e4-96e9-1493-d848-e68ea0341e20/mzaf_1204597079098042145.plus.aac.p.m4a",
+          "country": "TWN"
+        }
+      ],
+      "liveTitleCount": 36,
+      "differentPrimaryArtistCount": 4
+    }
+  ],
+  "albumLookup": [
+    {
+      "kind": "albums",
+      "url": "https://itunes.apple.com/lookup?id=300117743&country=hk&entity=album&limit=200",
+      "elapsedSeconds": 1.644,
+      "resultCount": 49,
+      "items": [
+        {
+          "wrapperType": "artist"
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721453716,
+          "collectionName": "11月的蕭邦",
+          "trackCount": 12
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721454234,
+          "collectionName": "范特西",
+          "trackCount": 10
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721459212,
+          "collectionName": "杰倫",
+          "trackCount": 10
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1858840329,
+          "collectionName": "恆星不忘 Forever Forever - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721455530,
+          "collectionName": "我很忙",
+          "trackCount": 10
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721459350,
+          "collectionName": "八度空間",
+          "trackCount": 10
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721450027,
+          "collectionName": "七里香",
+          "trackCount": 10
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1722042209,
+          "collectionName": "聖誕星 (feat. 楊瑞代) - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721454339,
+          "collectionName": "最偉大的作品",
+          "trackCount": 12
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721464893,
+          "collectionName": "葉惠美",
+          "trackCount": 11
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721459367,
+          "collectionName": "2004無與倫比演唱會 (Live)",
+          "trackCount": 25
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721449325,
+          "collectionName": "范特西 - Single",
+          "trackCount": 3
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1788865582,
+          "collectionName": "Six Degrees - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721460694,
+          "collectionName": "魔杰座",
+          "trackCount": 11
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721449111,
+          "collectionName": "說好不哭 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721457718,
+          "collectionName": "周杰倫2007世界巡迴演唱會",
+          "trackCount": 21
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721453996,
+          "collectionName": "依然范特西",
+          "trackCount": 10
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721450090,
+          "collectionName": "等你下課 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721449917,
+          "collectionName": "跨時代",
+          "trackCount": 11
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721467014,
+          "collectionName": "十二新作",
+          "trackCount": 12
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721457659,
+          "collectionName": "不能說的秘密電影原聲帶",
+          "trackCount": 25
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721464851,
+          "collectionName": "周杰倫地表最強世界巡迴演唱會",
+          "trackCount": 25
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721456244,
+          "collectionName": "周杰倫的床邊故事",
+          "trackCount": 10
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721450237,
+          "collectionName": "The One 演唱會 (Live)",
+          "trackCount": 20
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721449635,
+          "collectionName": "我是如此相信 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1754949968,
+          "collectionName": "稻香 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721479381,
+          "collectionName": "魔天倫世界巡迴演唱會 (Live)",
+          "trackCount": 22
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721447979,
+          "collectionName": "Mojito - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721843417,
+          "collectionName": "尋找周杰倫 - EP",
+          "trackCount": 4
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721449112,
+          "collectionName": "霍元甲 - Single",
+          "trackCount": 2
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721465324,
+          "collectionName": "超時代演唱會",
+          "trackCount": 24
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1818530916,
+          "collectionName": "即興曲 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721457634,
+          "collectionName": "哎呦,不錯哦",
+          "trackCount": 12
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721454665,
+          "collectionName": "驚嘆號",
+          "trackCount": 11
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721449200,
+          "collectionName": "黃金甲 - Single",
+          "trackCount": 2
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721889343,
+          "collectionName": "Try - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721453192,
+          "collectionName": "天地一鬥 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721449073,
+          "collectionName": "不愛我就拉倒 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721447877,
+          "collectionName": "千山萬水 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1722045215,
+          "collectionName": "黃俊郎的黑",
+          "trackCount": 8
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721448748,
+          "collectionName": "最偉大的作品 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721449876,
+          "collectionName": "阿爸 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1724936021,
+          "collectionName": "2004無與倫比演唱會 (Live)",
+          "trackCount": 13
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721886396,
+          "collectionName": "忍者 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721448735,
+          "collectionName": "英雄 - Single",
+          "trackCount": 1
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721450087,
+          "collectionName": "天台電影原聲帶",
+          "trackCount": 33
+        },
+        {
+          "wrapperType": "collection",
+          "collectionId": 1721886505,
+          "collectionName": "雙截棍 - Single",
+          "trackCount": 1
+        }
+      ]
+    },
+    {
+      "kind": "albumTracks",
+      "url": "https://itunes.apple.com/lookup?id=1887230874&country=hk&entity=song",
+      "elapsedSeconds": 1.455,
+      "resultCount": 14,
+      "items": [
+        {
+          "wrapperType": "collection",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230875,
+          "trackName": "太陽之子"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230877,
+          "trackName": "西西里"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230879,
+          "trackName": "那天下雨了"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230880,
+          "trackName": "湘女多情"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230881,
+          "trackName": "誰稀罕"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230882,
+          "trackName": "七月的極光"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230883,
+          "trackName": "愛琴海"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230885,
+          "trackName": "I Do"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230887,
+          "trackName": "聖徒"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230888,
+          "trackName": "女兒殿下"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230890,
+          "trackName": "淘金小鎮"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230891,
+          "trackName": "鄉間的路"
+        },
+        {
+          "wrapperType": "track",
+          "kind": "song",
+          "collectionId": 1887230874,
+          "collectionName": "太陽之子",
+          "trackCount": 13,
+          "trackId": 1887230892,
+          "trackName": "聖誕星 (feat. 楊瑞代)"
+        }
+      ]
+    }
+  ],
+  "audioProbe": [
+    {
+      "artist": "周杰伦",
+      "country": "hk",
+      "trackId": 1721450047,
+      "title": "擱淺",
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/2b/c5/a42bc51e-5165-fc91-cea3-6f4dda6130dd/mzaf_5350115574480063921.plus.aac.p.m4a",
+      "fullTrackDurationMs": 238133,
+      "exitCode": 0,
+      "elapsedSeconds": 2.917,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "30.020998"
+        }
+      },
+      "error": ""
+    },
+    {
+      "artist": "周杰伦",
+      "country": "cn",
+      "trackId": 536686969,
+      "title": "暗号 (Live)",
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/89/a9/9c89a977-22f1-612f-d534-e321e841d0c9/mzaf_14689484468896032593.plus.aac.p.m4a",
+      "fullTrackDurationMs": 287387,
+      "exitCode": 0,
+      "elapsedSeconds": 2.906,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "30.000998"
+        }
+      },
+      "error": ""
+    },
+    {
+      "artist": "陈奕迅",
+      "country": "hk",
+      "trackId": 542910175,
+      "title": "歲月如歌",
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/eb/3b/32eb3b10-5ebb-5d71-50d9-9d48078fd945/mzaf_1831765404490227037.plus.aac.p.m4a",
+      "fullTrackDurationMs": 207852,
+      "exitCode": 0,
+      "elapsedSeconds": 1.273,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "30.000998"
+        }
+      },
+      "error": ""
+    },
+    {
+      "artist": "五月天",
+      "country": "tw",
+      "trackId": 1158763998,
+      "title": "派對動物",
+      "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/c3/8f/34c38f00-ce4d-2c53-9b33-37805a623faf/mzaf_16070079516222580775.plus.aac.p.m4a",
+      "fullTrackDurationMs": 249957,
+      "exitCode": 0,
+      "elapsedSeconds": 2.706,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "30.011995"
+        }
+      },
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <title>RiffRush 管理后台</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="stylesheet" href="./admin.css" />
+    <script type="module" src="./admin.js"></script>
+  </head>
+  <body>
+    <main id="auth" class="auth-layout" hidden></main>
+    <div id="shell" hidden>
+      <aside>
+        <a class="brand" href="#overview"><img src="./mark.svg" alt="" /><b>RiffRush</b></a>
+        <div class="nav-caption">工作空间</div>
+        <nav id="workspace" aria-label="工作空间"></nav>
+        <div class="nav-caption">内容管理</div>
+        <nav id="content-nav" aria-label="内容管理"></nav>
+        <div class="account">
+          <button id="account" title="修改管理员密码">
+            <span class="admin-avatar"></span><span><strong>管理员</strong><small>账户设置</small></span>
+          </button>
+          <button id="logout" class="icon-btn" aria-label="退出登录" title="退出登录"></button>
+        </div>
+      </aside>
+      <main class="workspace">
+        <header class="topbar">
+          <div class="crumb"><span class="brand-mini"></span>管理后台 <span>/</span> <strong id="crumb"></strong></div>
+          <span id="connection" class="connection">已连接服务</span>
+        </header>
+        <div class="canvas">
+          <div class="page-head">
+            <div>
+              <h1 id="heading"></h1>
+              <p id="subtitle"></p>
+            </div>
+            <button id="refresh" class="btn" type="button"></button>
+          </div>
+          <div id="view"></div>
+        </div>
+      </main>
+    </div>
+    <dialog id="detail" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>请启用 JavaScript 以使用 RiffRush 管理后台。</noscript>
+  </body>
+</html>
